@@ -1,29 +1,29 @@
-本脚本适用环境：
-系统支持：CentOS，Debian，Ubuntu
-内存要求：≥128M
-日期：2021 年 11 月 18 日
+本脚本适用环境：    
+系统支持：CentOS，Debian，Ubuntu    
+内存要求：≥128M    
+日期：2021 年 11 月 18 日    
+    
+关于本脚本：    
+一键安装 ShadowsocksR 服务端。    
+ShadowsocksR 协议插件文档    
 
-关于本脚本：
-一键安装 ShadowsocksR 服务端。
-ShadowsocksR 协议插件文档
+默认配置：    
+服务器端口：自己设定（如不设定，默认为 8989）    
+密码：自己设定（如不设定，默认为 teddysun.com）    
+加密方式：自己设定（如不设定，默认为 aes-256-cfb）    
+协议（Protocol）：自己设定（如不设定，默认为 origin）    
+混淆（obfs）：自己设定（如不设定，默认为 plain）    
+   
+客户端下载：   
+https://github.com/iMeiji/shadowsocks_install/releases/tag/0.13   
 
-默认配置：
-服务器端口：自己设定（如不设定，默认为 8989）
-密码：自己设定（如不设定，默认为 teddysun.com）
-加密方式：自己设定（如不设定，默认为 aes-256-cfb）
-协议（Protocol）：自己设定（如不设定，默认为 origin）
-混淆（obfs）：自己设定（如不设定，默认为 plain）
-
-客户端下载：
-https://github.com/iMeiji/shadowsocks_install/releases/tag/0.13
-
-使用方法：
-使用root用户登录，运行以下命令：
+使用方法：   
+使用root用户登录，运行以下命令：   
 
 wget --no-check-certificate https://raw.githubusercontent.com/teddysun/shadowsocks_install/master/shadowsocksR.sh
-chmod +x shadowsocksR.sh
-./shadowsocksR.sh 2>&1 | tee shadowsocksR.log
-安装完成后，脚本提示如下：
+chmod +x shadowsocksR.sh   
+./shadowsocksR.sh 2>&1 | tee shadowsocksR.log   
+安装完成后，脚本提示如下：   
 
 Congratulations, ShadowsocksR server install completed!
 Your Server IP        :your_server_ip
